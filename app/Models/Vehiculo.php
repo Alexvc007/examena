@@ -6,5 +6,10 @@ use Illuminate\Database\Eloquent\Model;
 
 class Vehiculo extends Model
 {
-    //
+    protected $fillable = [
+        'auto',
+        'placa',
+        'color',
+        'anno',
+    ];
 }

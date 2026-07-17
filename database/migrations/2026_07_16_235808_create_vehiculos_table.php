@@ -13,6 +13,10 @@ return new class extends Migration
     {
         Schema::create('vehiculos', function (Blueprint $table) {
             $table->id();
+            $table->string('auto', 100);
+            $table->string('placa', 100);
+            $table->string('color', 100);
+            $table->decimal('anno', 8,2);
             $table->timestamps();
         });
     }
